@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="10" y="20" width="60" height="70" rx="8" fill="#e0e7ff" transform="rotate(-10 40 55)"/>
+  <rect x="20" y="15" width="60" height="70" rx="8" fill="#c7d2fe" transform="rotate(-5 50 50)"/>
+  <rect x="30" y="10" width="60" height="70" rx="8" fill="url(#cardGrad)"/>
+  <text x="60" y="52" font-family="Inter, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">?</text>
+</svg>
